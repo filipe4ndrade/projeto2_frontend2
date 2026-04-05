@@ -1,0 +1,22 @@
+.search-query {
+  color: #ffd700;
+  font-style: italic;
+}
+
+.results-count {
+  color: #aaa;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.no-results-container {
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.no-results-hint {
+  color: #888;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
